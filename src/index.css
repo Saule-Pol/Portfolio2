@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f3f3;
+  color: black;
+}
+
+.nav {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: lightgray;
+}
+
+.page-container {
+  padding: 30px;
+}
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  background-color: #1e1e1e;
+  color: white;
+  padding: 60px 40px;
+  min-height: 600px;
+}
+
+.home-image img {
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.home-text {
+  max-width: 450px;
+}
+
+.home-text h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.home-text p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: lightgray;
+}
+
+.page-box {
+  background-color: white;
+  padding: 30px;
+  width: 800px;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.extra-text {
+  margin-top: 15px;
+}
+
+ul {
+  line-height: 1.8;
+}

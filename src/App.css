@@ -1,0 +1,112 @@
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: black;
+  background: lightgray;
+  border: 2px solid transparent;
+  margin-bottom: 24px;
+}
+
+.counter:hover {
+  border-color: black;
+}
+
+button:focus {
+  outline: 2px solid black;
+}
+
+.hero {
+  position: relative;
+}
+
+.base {
+  display: block;
+  width: 170px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.framework {
+  position: absolute;
+  top: 34px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  height: 28px;
+}
+
+.vite {
+  position: absolute;
+  top: 107px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  height: 26px;
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid black;
+}
+
+#next-steps div {
+  flex: 1;
+  padding: 30px;
+}
+
+.icon {
+  width: 22px;
+  height: 22px;
+  margin-bottom: 15px;
+}
+
+#docs {
+  border-right: 1px solid black;
+}
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+  margin: 32px 0 0;
+  display: flex;
+  gap: 8px;
+}
+
+#next-steps ul .logo {
+  height: 18px;
+}
+
+#next-steps ul a {
+  color: black;
+  font-size: 16px;
+  text-decoration: none;
+  background: lightgray;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+}
+
+#next-steps ul a:hover {
+  background: gray;
+  color: white;
+}
+
+#next-steps ul a .button-icon {
+  width: 18px;
+  height: 18px;
+}
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid black;
+}
